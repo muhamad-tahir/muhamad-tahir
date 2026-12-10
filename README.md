@@ -232,20 +232,22 @@ Modeling and control of power converters and electrical drives, with an interest
 </p>
 
 
-<h3 align="center">Let's Connect</h3>
+
+<p align="center">
+  <img src="./connect.svg" width="220" alt="Let's Connect" />
+</p>
 
 <p align="center">
   Open to research collaborations, academic discussions, and professional opportunities.
 </p>
 
+
 <p align="center">
-  <a href="https://www.linkedin.com/in/muhammadtahir7">
-    <img src="https://img.shields.io/badge/LinkedIn-650B24?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:tahir_muhammad@korea.ac.kr">
-    <img src="https://img.shields.io/badge/Email-650B24?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+  <a href="https://www.linkedin.com/in/muhammadtahir7"><img src="https://img.shields.io/badge/LinkedIn-650B24?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHRleHQgeD0iMiIgeT0iMjAiIGZpbGw9IndoaXRlIiBmb250LXNpemU9IjIyIiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1mYW1pbHk9IkFyaWFsIj5pbjwvdGV4dD48L3N2Zz4=" height="28" alt="LinkedIn" /></a>
+  &nbsp;
+  <a href="mailto:tahir_muhammad@korea.ac.kr"><img src="https://img.shields.io/badge/Email-650B24?style=flat-square&logo=gmail&logoColor=white" height="28" alt="Email" /></a>
 </p>
+
 
 <!-- PROFILE VIEWS -->
 <p align="center">
