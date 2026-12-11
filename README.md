@@ -232,6 +232,20 @@ Modeling and control of power converters and electrical drives, with an interest
 </p>
 
 
+<!-- GITHUB CONTRIBUTIONS -->
+<h3 align="center">GitHub Contributions</h3>
+
+<p align="center">
+  <img
+    width="480"
+    src="https://streak-stats.demolab.com?user=muhamad-tahir&background=FFFFFF&border=E5D5DA&stroke=E5D5DA&ring=941B3B&fire=941B3B&currStreakNum=941B3B&sideNums=650B24&currStreakLabel=941B3B&sideLabels=650B24&dates=FFFFFF&border_radius=8&card_height=170"
+    alt="GitHub Contribution Statistics"
+  />
+</p>
+
+<p align="center">
+  <img src="./divider.svg" width="100%" />
+</p>
 
 <p align="center">
   <img src="./connect.svg" width="220" alt="Let's Connect" />
