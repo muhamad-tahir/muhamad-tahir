@@ -1,4 +1,3 @@
-
 <!-- HEADER -->
 <p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:590019,50:750020,100:941B3B&height=220&section=header&text=Muhammad%20Tahir&fontSize=48&fontColor=FFFFFF&fontAlignY=35&desc=Graduate%20Researcher%20at%20Korea%20University&descSize=18&descAlignY=55" />
@@ -11,7 +10,9 @@
 
 <!-- SOCIAL AND ACADEMIC LINKS -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Portfolio-650B24?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  <a href="https://muhamad-tahir.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio-650B24?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
   <a href="https://www.linkedin.com/in/muhammadtahir7"><img src="https://img.shields.io/badge/LinkedIn-650B24?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://orcid.org/0009-0004-1637-5728"><img src="https://img.shields.io/badge/ORCID-650B24?style=for-the-badge&logo=orcid&logoColor=white" /></a>
   <img src="https://img.shields.io/badge/Google%20Scholar-650B24?style=for-the-badge&logo=googlescholar&logoColor=white" />
